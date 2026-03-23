@@ -19,7 +19,7 @@
     </PackageReference>
     <PackageReference Include="Xunit.StaFact" Version="1.2.69" />
     <PackageReference Include="FluentAssertions" Version="7.2.1" />
-    <PackageReference Include="coverlet.collector" Version="6.0.4">
+    <PackageReference Include="coverlet.collector" Version="8.0.1">
       <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
       <PrivateAssets>all</PrivateAssets>
     </PackageReference>
