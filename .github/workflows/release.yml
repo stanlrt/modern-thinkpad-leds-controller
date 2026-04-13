@@ -101,7 +101,7 @@ jobs:
           Write-Host "File size: $((Get-Item $msiFile).Length / 1MB) MB"
 
       - name: Create GitHub Release
-        uses: softprops/action-gh-release@v2
+        uses: softprops/action-gh-release@v3
         with:
           files: ${{ steps.build_msi.outputs.msi_name }}
           name: ${{ steps.build_msi.outputs.version }}
