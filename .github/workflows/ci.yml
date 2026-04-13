@@ -36,7 +36,7 @@ jobs:
 
       - name: Start lint check
         id: lint_check_start
-        uses: actions/github-script@v8
+        uses: actions/github-script@v9
         with:
           script: |
             const response = await github.rest.checks.create({
@@ -76,7 +76,7 @@ jobs:
 
       - name: Complete lint check
         if: always()
-        uses: actions/github-script@v8
+        uses: actions/github-script@v9
         env:
           CHECK_RUN_ID: ${{ steps.lint_check_start.outputs.check_run_id }}
           LINT_FORMAT_OUTCOME: ${{ steps.lint_run.outcome }}
@@ -104,7 +104,7 @@ jobs:
       - name: Start test check
         id: test_check_start
         if: always()
-        uses: actions/github-script@v8
+        uses: actions/github-script@v9
         with:
           script: |
             const response = await github.rest.checks.create({
@@ -133,7 +133,7 @@ jobs:
 
       - name: Complete test check
         if: always()
-        uses: actions/github-script@v8
+        uses: actions/github-script@v9
         env:
           CHECK_RUN_ID: ${{ steps.test_check_start.outputs.check_run_id }}
           LINT_FORMAT_OUTCOME: ${{ steps.lint_run.outcome }}
